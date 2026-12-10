@@ -1,0 +1,7 @@
+# This repository is scoped to pbi_enum.py and its docs.
+# Ignore every top-level entry, then allow only these:
+/*
+!/pbi_enum.py
+!/README.md
+!/LICENSE
+!/.gitignore
