@@ -21,9 +21,9 @@ POST https://api.powerbi.com/AADRedirect/public/email/accountStatus
 | `500` + `AADEmailAccountStatusFailed` | The domain has no Microsoft tenant |
 
 > [!WARNING]
-> **For authorised security testing only.** Only run this against
-> organisations you have written permission to test. Enumerating accounts at
-> an organisation you are not authorised to assess may be illegal in your
+> **For authorized security testing only.** Only run this against
+> organizations you have written permission to test. Enumerating accounts at
+> an organization you are not authorized to assess may be illegal in your
 > jurisdiction. You are responsible for how you use it.
 
 ---
